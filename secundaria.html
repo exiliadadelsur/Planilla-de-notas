@@ -1,0 +1,771 @@
+<!DOCTYPE html><html class="dark" lang="es"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { 'colors': { 'on-error': '#690005', 'on-primary-fixed': '#2a1800', 'surface-container-highest': '#43311a', 'surface-dim': '#1e1001', 'secondary-fixed-dim': '#e6c18b', 'on-secondary': '#422c03', 'tertiary-fixed-dim': '#fcba66', 'background': '#1e1001', 'surface-container-lowest': '#180b00', 'secondary': '#e6c18b', 'on-secondary-container': '#d7b37e', 'surface-container': '#2c1d07', 'on-tertiary': '#472a00', 'on-primary-container': '#6d4500', 'on-primary-fixed-variant': '#633f00', 'on-secondary-fixed-variant': '#5b4218', 'surface': '#1e1001', 'on-error-container': '#ffdad6', 'on-tertiary-fixed': '#2a1700', 'surface-variant': '#43311a', 'primary': '#ffd49e', 'on-surface': '#fcdebc', 'surface-container-low': '#271905', 'error-container': '#93000a', 'outline-variant': '#504538', 'inverse-surface': '#fcdebc', 'inverse-on-surface': '#3f2d16', 'tertiary-fixed': '#ffddb8', 'tertiary-container': '#f4b260', 'error': '#ffb4ab', 'inverse-primary': '#805613', 'on-tertiary-fixed-variant': '#653e00', 'on-primary': '#462b00', 'surface-bright': '#48361e', 'surface-tint': '#f5bc70', 'tertiary': '#ffd3a1', 'primary-fixed': '#ffddb5', 'primary-fixed-dim': '#f5bc70', 'surface-container-high': '#382711', 'secondary-fixed': '#ffddaf', 'on-background': '#fcdebc', 'on-surface-variant': '#d4c4b3', 'secondary-container': '#5e451a', 'outline': '#9c8e7f', 'on-secondary-fixed': '#281800', 'primary-container': '#edb56a', 'on-tertiary-container': '#6e4400' }, 'borderRadius': { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, 'spacing': { 'space-lg': '1.25rem', 'margin-md': '1.5rem', 'space-sm': '0.5rem', 'space-xs': '0.25rem', 'gutter': '1rem', 'margin': '1rem', 'margin-lg': '2.5rem', 'gutter-lg': '1.5rem', 'space-xl': '2rem', 'space-md': '0.75rem' }, 'fontFamily': { 'label-md': [ 'Roboto Flex' ], 'headline-lg': [ 'Roboto Flex' ], 'title-md': [ 'Roboto Flex' ], 'label-lg': [ 'Roboto Flex' ], 'body-md': [ 'Roboto Flex' ], 'display-lg': [ 'Roboto Flex' ], 'headline-sm': [ 'Roboto Flex' ], 'tabular-grade': [ 'Roboto Flex' ], 'headline-md': [ 'Roboto Flex' ], 'body-sm': [ 'Roboto Flex' ], 'headline-lg-mobile': [ 'Roboto Flex' ], 'label-sm': [ 'Roboto Flex' ], 'body-lg': [ 'Roboto Flex' ] }, 'fontSize': { 'label-md': [ '12px', { 'lineHeight': '16px', 'letterSpacing': '0.02em', 'fontWeight': '500' } ], 'headline-lg': [ '32px', { 'lineHeight': '40px', 'letterSpacing': '-0.01em', 'fontWeight': '700' } ], 'title-md': [ '16px', { 'lineHeight': '24px', 'fontWeight': '600' } ], 'label-lg': [ '14px', { 'lineHeight': '20px', 'letterSpacing': '0.01em', 'fontWeight': '600' } ], 'body-md': [ '14px', { 'lineHeight': '20px', 'fontWeight': '400' } ], 'display-lg': [ '40px', { 'lineHeight': '48px', 'letterSpacing': '-0.02em', 'fontWeight': '700' } ], 'headline-sm': [ '20px', { 'lineHeight': '28px', 'fontWeight': '600' } ], 'tabular-grade': [ '15px', { 'lineHeight': '20px', 'letterSpacing': '0.05em', 'fontWeight': '600' } ], 'headline-md': [ '24px', { 'lineHeight': '32px', 'fontWeight': '600' } ], 'body-sm': [ '12px', { 'lineHeight': '16px', 'fontWeight': '400' } ], 'headline-lg-mobile': [ '26px', { 'lineHeight': '34px', 'fontWeight': '700' } ], 'label-sm': [ '11px', { 'lineHeight': '14px', 'letterSpacing': '0.03em', 'fontWeight': '500' } ], 'body-lg': [ '16px', { 'lineHeight': '24px', 'fontWeight': '400' } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary selection:text-on-primary"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-high/95 backdrop-blur-md border-b border-primary/20"><div class="h-16 w-full px-margin-lg flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md"><img alt="Logo Cátedra Digital" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBoFwXrcGygADeUB5o3ibZ8anW9E48eKSWhOW7BNpRD3UWPtRSCRXpMwtp-Abvz2_GrM39gwjpoM87s-xDPR4m4b2grlsSZuUhnkHvz-ZTwSQD6jiqTbl70v9fC7a5xz2yINwhpBTjShrMuVMqxMP6l7rnx5ZESj6pmjXBB_xq0EI8U7abkz4OD3ji8OaWWnFup2BdrEJ7CGWnuXu9ON21TA8JksktwdniraQECXc8i"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">Cátedra</span><span class="font-label-sm text-label-sm text-primary tracking-wide leading-none mt-space-xs">Portal Docente Universitario</span></div></div><nav class="hidden xl:flex items-center gap-space-lg h-full" data-active-classes="text-primary font-title-md border-b-2 border-primary"><a class="h-full flex items-center px-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="mis-cursos" href="#">Mis Cursos</a><a class="h-full flex items-center px-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="planillas-de-calificacion" href="#">Planillas de Calificación</a><a class="h-full flex items-center px-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="metricas-y-estadisticas" href="#">Métricas &amp; Estadísticas</a><a class="h-full flex items-center px-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="calendario-academico" href="#">Calendario Académico</a></nav><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center bg-surface-container-low px-space-md py-space-xs rounded-lg border border-outline-variant/40"><span class="material-symbols-outlined text-primary text-sm mr-space-xs">event_note</span><span class="font-label-sm text-label-sm text-on-surface-variant">Ciclo Lectivo 2025 - 1° Cuatrimestre</span></div><button aria-label="Notificaciones académicas" class="relative p-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-primary ring-2 ring-surface-container-high"></span></button><div class="flex items-center gap-space-sm pl-space-sm border-l border-outline-variant/40"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3-paOqE2kDogU4E5eVxQqtLvSHu5kg6qB20Qfz34J1NGhGBvUYn4aMAKSd1LOnOuJLVy6gEhCQTwjhZTSA8Mk-MeamJsGBvsW8SicL_P52jSEsv1mV4plU0-7WgV0FeAjO249PX-nMrnwtXL8BB-UpTVRtDHMxH1WV4S5XobjT0xpX2jOTCBceTlH2hZdpFtgNbr9u5b_3_7DvW_4erCSX5jx7UPAg0KhM-TWFnV-"><div class="hidden lg:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Prof. Mariana Valenzuela</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Docente Titular</span></div></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- BANNER SUPERIOR CONTEXTUAL DEL CURSO -->
+<section class="relative w-full px-margin-lg py-space-lg bg-surface-container-high" style="color: rgb(255, 255, 255);">
+<div class="flex flex-col gap-space-md">
+<!-- Navegación de retorno y estado de sincronización -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<a class="inline-flex items-center gap-space-xs text-primary hover:text-on-surface transition-colors font-label-lg text-label-lg group" href="#">
+<span class="material-symbols-outlined text-lg transition-transform group-hover:-translate-x-1">arrow_back</span>
+          Volver a Mis Cursos
+        </a>
+<div class="flex items-center gap-space-sm px-space-md py-1 bg-surface-container rounded-full">
+<span class="w-2 h-2 rounded-full bg-[#68C488] animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="syncStatus" style="color: rgb(226, 232, 240); font-weight: 500;">Sincronizado: Último guardado automático hace 2 minutos</span>
+</div>
+</div>
+<!-- Título Principal y Metadata Académica -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg pt-space-xs">
+<div class="flex flex-col gap-space-xs">
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="px-space-sm py-0.5 rounded bg-primary/15 text-primary font-label-sm text-label-sm tracking-wide uppercase font-semibold">Cátedra Troncal</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">Código SysAcad: AED-2025-1C</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight" style="color: rgb(255, 255, 255); text-shadow: rgba(0, 0, 0, 0.5) 0px 1px 2px;">Algoritmos y Estructuras de Datos II</h1>
+<p class="font-body-md text-body-md text-on-surface-variant flex flex-wrap items-center gap-space-xs" style="color: rgb(226, 232, 240); font-weight: 500;">
+<span>Comisión 2K1</span>
+<span>•</span>
+<span>1° Cuatrimestre 2025</span>
+<span>•</span>
+<span class="text-secondary font-medium">Turno Noche (18:30 - 22:30 hs)</span>
+</p>
+</div>
+<!-- Badges contextuales de aula y cátedra -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<div class="flex items-center gap-space-xs px-space-md py-space-xs bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-primary text-base">meeting_room</span>
+<span class="font-label-md text-label-md text-on-surface">Aula Magna 3</span>
+</div>
+<div class="flex items-center gap-space-xs px-space-md py-space-xs bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-primary text-base">groups</span>
+<span class="font-label-md text-label-md text-on-surface">38 Alumnos Matriculados</span>
+</div>
+<div class="flex items-center gap-space-xs px-space-md py-space-xs bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-primary text-base">school</span>
+<span class="font-label-md text-label-md text-on-surface">Prof. Titular Mariana Valenzuela</span>
+</div>
+</div>
+</div>
+<!-- Barra de herramientas operativas -->
+<div class="flex flex-wrap items-center justify-between gap-space-md pt-space-xs">
+<div class="flex flex-wrap items-center gap-space-sm">
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-bright text-on-surface font-label-md text-label-md transition-colors" type="button">
+<span class="material-symbols-outlined text-primary text-lg">tune</span>
+            Criterios: Promoción ≥ 7.00 • Regular ≥ 4.00
+          </button>
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-bright text-on-surface font-label-md text-label-md transition-colors" type="button">
+<span class="material-symbols-outlined text-secondary text-lg">download</span>
+            Exportar Acta Oficial (PDF/XLS)
+          </button>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-bright text-on-surface font-label-md text-label-md transition-colors" type="button">
+<span class="material-symbols-outlined text-lg">lock</span>
+            Cerrar Acta Definitiva
+          </button>
+<button class="inline-flex items-center gap-space-xs px-space-lg py-space-xs rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg font-bold shadow-md hover:brightness-110 active:scale-95 transition-all" id="saveButton" type="button">
+<span class="material-symbols-outlined text-lg font-bold">check_circle</span>
+            Guardar Cambios de Notas
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- PANEL DE ESTADÍSTICAS EN VIVO Y DISTRIBUCIÓN -->
+<section class="w-full px-margin-lg py-space-lg bg-surface flex flex-col gap-space-lg" style="color: rgb(255, 255, 255);">
+<!-- Grid de métricas en 4 tarjetas -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md"><!-- Tarjeta 1: Aprobados / Regularizados totales -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between shadow-sm relative overflow-hidden group border border-outline-variant/30">
+  <div class="absolute -right-4 -bottom-4 w-24 h-24 bg-[#4ade80]/15 rounded-full blur-xl pointer-events-none"></div>
+  <div class="flex items-center justify-between mb-space-sm">
+    <span class="font-label-lg text-base text-[#ffffff] font-bold tracking-wide">Tasa de Aprobación Global</span>
+    <span class="material-symbols-outlined text-[#4ade80] text-2xl">verified</span>
+  </div>
+  <div class="flex items-baseline gap-space-xs">
+    <span class="font-display-lg text-display-lg text-[#4ade80] font-bold drop-shadow-sm">84.2%</span>
+    <span class="font-label-md text-sm text-[#f1f5f9] font-semibold">32 de 38 alumnos</span>
+  </div>
+  <div class="mt-space-md flex items-center gap-space-xs font-body-md text-sm text-[#e2e8f0]">
+    <span class="material-symbols-outlined text-sm text-[#4ade80] font-bold">trending_up</span>
+    <span class="font-semibold">+4.2% respecto al cuatrimestre anterior</span>
+  </div>
+</div>
+<!-- Tarjeta 2: Promocionales -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between shadow-sm relative overflow-hidden group border border-outline-variant/30">
+  <div class="absolute -right-4 -bottom-4 w-24 h-24 bg-[#4ade80]/15 rounded-full blur-xl pointer-events-none"></div>
+  <div class="flex items-center justify-between mb-space-sm">
+    <span class="font-label-lg text-base text-[#ffffff] font-bold tracking-wide">Alumnos Promocionales</span>
+    <span class="material-symbols-outlined text-[#4ade80] text-2xl">workspace_premium</span>
+  </div>
+  <div class="flex items-baseline gap-space-xs">
+    <span class="font-display-lg text-display-lg text-[#4ade80] font-bold drop-shadow-sm">19</span>
+    <span class="font-label-md text-sm text-[#f1f5f9] font-semibold">50.0% de la cohorte</span>
+  </div>
+  <div class="mt-space-md font-body-md text-sm text-[#e2e8f0] font-semibold">
+    Promedio ≥ 7.00 sin adeudar instancias
+  </div>
+</div>
+<!-- Tarjeta 3: Regulares -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between shadow-sm relative overflow-hidden group border border-outline-variant/30">
+  <div class="absolute -right-4 -bottom-4 w-24 h-24 bg-[#fbbf24]/15 rounded-full blur-xl pointer-events-none"></div>
+  <div class="flex items-center justify-between mb-space-sm">
+    <span class="font-label-lg text-base text-[#ffffff] font-bold tracking-wide">Alumnos Regulares</span>
+    <span class="material-symbols-outlined text-[#fbbf24] text-2xl">assignment_turned_in</span>
+  </div>
+  <div class="flex items-baseline gap-space-xs">
+    <span class="font-display-lg text-display-lg text-[#fbbf24] font-bold drop-shadow-sm">13</span>
+    <span class="font-label-md text-sm text-[#f1f5f9] font-semibold">34.2% del curso</span>
+  </div>
+  <div class="mt-space-md font-body-md text-sm text-[#e2e8f0] font-semibold">
+    Habilitados a rendir Examen Final Libre/Regular
+  </div>
+</div>
+<!-- Tarjeta 4: Reprobados / Libres -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between shadow-sm relative overflow-hidden group border border-outline-variant/30">
+  <div class="absolute -right-4 -bottom-4 w-24 h-24 bg-[#f87171]/15 rounded-full blur-xl pointer-events-none"></div>
+  <div class="flex items-center justify-between mb-space-sm">
+    <span class="font-label-lg text-base text-[#ffffff] font-bold tracking-wide">Reprobados / Libres</span>
+    <span class="material-symbols-outlined text-[#f87171] text-2xl">cancel</span>
+  </div>
+  <div class="flex items-baseline gap-space-xs">
+    <span class="font-display-lg text-display-lg text-[#f87171] font-bold drop-shadow-sm">6</span>
+    <span class="font-label-md text-sm text-[#f1f5f9] font-semibold">15.8% del total</span>
+  </div>
+  <div class="mt-space-md font-body-md text-sm text-[#e2e8f0] font-semibold">
+    4 estudiantes aún optan por Extraordinario
+  </div>
+</div></div>
+<!-- Barra gráfica de desglose del estado del curso -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col gap-space-md"><div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
+  <div class="flex items-center gap-space-sm">
+    <span class="material-symbols-outlined text-[#fbbf24] text-2xl">donut_large</span>
+    <span class="font-headline-sm text-headline-sm text-[#ffffff] font-bold">Distribución Proporcional de la Cohorte</span>
+  </div>
+  <span class="font-label-md text-sm text-[#f1f5f9] font-semibold">Base evaluada: 38 estudiantes matriculados</span>
+</div>
+<!-- Barra segmentada continua con colores más vivos -->
+<div class="w-full h-4 bg-surface-container-lowest rounded-full overflow-hidden flex ring-1 ring-white/10 shadow-inner">
+  <div class="h-full bg-[#22c55e] transition-all" style="width: 50.0%;" title="Promocionales: 19 alumnos (50%)"></div>
+  <div class="h-full bg-[#fbbf24] transition-all" style="width: 34.2%;" title="Regulares: 13 alumnos (34.2%)"></div>
+  <div class="h-full bg-[#f97316] transition-all" style="width: 10.5%;" title="En Extraordinario: 4 alumnos (10.5%)"></div>
+  <div class="h-full bg-[#ef4444] transition-all" style="width: 5.3%;" title="Libres definitivos: 2 alumnos (5.3%)"></div>
+</div>
+<!-- Leyenda descriptiva interactiva con badges de filtro de mayor tamaño y contraste -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs text-[#ffffff]">
+  <button class="filter-tab active flex items-center gap-space-xs px-4 py-1.5 rounded-full bg-surface-bright text-[#ffffff] font-label-lg text-sm font-bold border border-white/20 transition-colors shadow-sm cursor-pointer" data-filter="all" type="button">
+    <span class="w-2.5 h-2.5 rounded-full bg-[#ffffff]"></span>
+    Ver Todos (38)
+  </button>
+  <button class="filter-tab flex items-center gap-space-xs px-4 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-bright text-[#ffffff] font-label-lg text-sm font-semibold border border-transparent hover:border-white/20 transition-colors cursor-pointer" data-filter="promocional" type="button">
+    <span class="w-2.5 h-2.5 rounded-full bg-[#4ade80]"></span>
+    Solo Promocionales (19)
+  </button>
+  <button class="filter-tab flex items-center gap-space-xs px-4 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-bright text-[#ffffff] font-label-lg text-sm font-semibold border border-transparent hover:border-white/20 transition-colors cursor-pointer" data-filter="regular" type="button">
+    <span class="w-2.5 h-2.5 rounded-full bg-[#fbbf24]"></span>
+    Solo Regulares (13)
+  </button>
+  <button class="filter-tab flex items-center gap-space-xs px-4 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-bright text-[#ffffff] font-label-lg text-sm font-semibold border border-transparent hover:border-white/20 transition-colors cursor-pointer" data-filter="extraordinario" type="button">
+    <span class="w-2.5 h-2.5 rounded-full bg-[#fb923c]"></span>
+    Requieren Extraordinario (4)
+  </button>
+  <button class="filter-tab flex items-center gap-space-xs px-4 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-bright text-[#ffffff] font-label-lg text-sm font-semibold border border-transparent hover:border-white/20 transition-colors cursor-pointer" data-filter="reprobado" type="button">
+    <span class="w-2.5 h-2.5 rounded-full bg-[#f87171]"></span>
+    Reprobados / Libres (6)
+  </button>
+</div></div>
+</section>
+<!-- SECCIÓN DE PLANILLA DE NOTAS Y SPREADSHEET DINÁMICO -->
+<section class="w-full px-margin-lg pb-space-xl flex flex-col gap-space-md">
+<!-- Controles de búsqueda, filtrado y vista -->
+<div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-space-md p-space-md bg-surface-container rounded-xl shadow-sm"><div class="relative flex-1 max-w-md">
+  <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[#fbbf24] text-xl font-bold">search</span>
+  <input class="w-full pl-10 pr-4 py-2.5 bg-surface-container-low text-[#ffffff] placeholder:text-[#cbd5e1] font-body-lg text-base rounded-lg outline-none focus:bg-surface-bright border border-outline-variant/40 transition-colors font-medium" id="studentSearch" placeholder="Buscar por Nombre y Apellido (ej. Benítez, Alvarez)..." type="text">
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+  <label class="font-label-lg text-base text-[#ffffff] font-bold" for="sortOrder">Ordenar:</label>
+  <select class="px-space-md py-2.5 bg-surface-container-low text-[#ffffff] font-label-lg text-base rounded-lg outline-none cursor-pointer border border-outline-variant/40 font-semibold" id="sortOrder">
+    <option value="az">Alfabético (A - Z)</option>
+    <option value="za">Alfabético (Z - A)</option>
+    <option value="high">Mejor Promedio</option>
+    <option value="low">Menor Promedio</option>
+  </select>
+  <div class="h-6 w-px bg-surface-bright mx-space-xs hidden sm:block"></div>
+  <span class="font-label-md text-base text-[#e2e8f0] font-medium">Mostrando <strong class="text-[#ffffff] font-bold text-lg" id="visibleCount">12</strong> de 38 estudiantes</span>
+</div></div>
+<!-- Contenedor de la Tabla Matrix -->
+<div class="w-full overflow-x-auto rounded-xl bg-surface-container shadow-md">
+<table class="w-full text-left border-collapse min-w-[1020px]" id="gradeMatrix">
+<thead><tr class="bg-surface-container-high text-on-surface-variant font-label-md text-sm tracking-wider uppercase">
+  <th class="py-3.5 px-3 text-center w-12 text-[#ffffff] font-bold text-sm tracking-wider" scope="col">#</th>
+  <th class="py-3.5 px-4 w-72 sticky left-0 bg-surface-container-high z-10 text-[#ffffff] font-bold text-sm tracking-wider" scope="col">Nombre y Apellido</th>
+  <th class="py-3.5 px-3 text-center w-28 text-[#ffffff] font-bold text-sm tracking-wider" scope="col">1° Parcial</th>
+  <th class="py-3.5 px-3 text-center w-28 bg-surface-container-highest/60 text-[#fde047] font-bold text-sm tracking-wider" scope="col">Recup. 1</th>
+  <th class="py-3.5 px-3 text-center w-28 text-[#ffffff] font-bold text-sm tracking-wider" scope="col">2° Parcial</th>
+  <th class="py-3.5 px-3 text-center w-28 bg-surface-container-highest/60 text-[#fde047] font-bold text-sm tracking-wider" scope="col">Recup. 2</th>
+  <th class="py-3.5 px-3 text-center w-32 bg-primary/10 text-[#fbbf24] font-bold text-sm tracking-wider" scope="col">Extraordinario</th>
+  <th class="py-3.5 px-3 text-center w-28 font-bold text-[#ffffff] text-sm tracking-wider" scope="col">Promedio</th>
+  <th class="py-3.5 px-4 text-center w-44 text-[#ffffff] font-bold text-sm tracking-wider" scope="col">Estado Académico</th>
+  <th class="py-3.5 px-3 text-center w-24 text-[#ffffff] font-bold text-sm tracking-wider" scope="col">Acciones</th>
+</tr></thead>
+<tbody class="divide-y divide-surface-container-high font-body-md text-body-md" id="studentsTableBody"><!-- Alumno 1: Promocional Directo -->
+<tr class="hover:bg-surface-container-high/60 transition-colors student-row" data-average="8.75" data-name="Alvarez Juan Ignacio" data-status="promocional">
+  <td class="py-3 px-3 text-center font-label-md text-base text-[#e2e8f0] font-bold">01</td>
+  <td class="py-3 px-4 font-bold text-[#ffffff] sticky left-0 bg-surface-container z-10 whitespace-nowrap text-base">
+    Alvarez, Juan Ignacio
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#4ade80] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="8.50">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#4ade80] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="9.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center bg-primary/5">
+    <span class="text-[#94a3b8] font-mono text-base font-bold">-</span>
+  </td>
+  <td class="py-3 px-3 text-center font-tabular-grade font-bold text-[#4ade80] text-lg">
+    8.75
+  </td>
+  <td class="py-3 px-4 text-center">
+    <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#22c55e]/20 text-[#4ade80] font-label-md text-sm font-bold border border-[#4ade80]/40">
+      <span class="w-2.5 h-2.5 rounded-full bg-[#4ade80]"></span>
+      PROMOCIONAL
+    </span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <button class="p-1.5 rounded text-[#cbd5e1] hover:text-[#fbbf24] hover:bg-surface-bright transition-colors cursor-pointer" title="Ver observación" type="button">
+      <span class="material-symbols-outlined text-lg">chat_bubble_outline</span>
+    </button>
+  </td>
+</tr>
+<!-- Alumno 2: Regular con Recup. 1 -->
+<tr class="hover:bg-surface-container-high/60 transition-colors student-row" data-average="6.50" data-name="Benítez Camila" data-status="regular">
+  <td class="py-3 px-3 text-center font-label-md text-base text-[#e2e8f0] font-bold">02</td>
+  <td class="py-3 px-4 font-bold text-[#ffffff] sticky left-0 bg-surface-container z-10 whitespace-nowrap text-base">
+    Benítez, Camila
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#fbbf24] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="4.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#4ade80] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="7.00">
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#fbbf24] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="6.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center bg-primary/5">
+    <span class="text-[#94a3b8] font-mono text-base font-bold">-</span>
+  </td>
+  <td class="py-3 px-3 text-center font-tabular-grade font-bold text-[#fbbf24] text-lg">
+    6.50
+  </td>
+  <td class="py-3 px-4 text-center">
+    <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#fbbf24]/20 text-[#fbbf24] font-label-md text-sm font-bold border border-[#fbbf24]/40">
+      <span class="w-2.5 h-2.5 rounded-full bg-[#fbbf24]"></span>
+      REGULAR
+    </span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <button class="p-1.5 rounded text-[#fbbf24] hover:bg-surface-bright transition-colors cursor-pointer" title="Nota docente: Recuperó con excelente resolución de árboles AVL" type="button">
+      <span class="material-symbols-outlined text-lg">chat</span>
+    </button>
+  </td>
+</tr>
+<!-- Alumno 3: En Riesgo / Requiere Extraordinario -->
+<tr class="hover:bg-surface-container-high/60 transition-colors student-row" data-average="3.00" data-name="Castro Facundo Nicolás" data-status="extraordinario">
+  <td class="py-3 px-3 text-center font-label-md text-base text-[#e2e8f0] font-bold">03</td>
+  <td class="py-3 px-4 font-bold text-[#ffffff] sticky left-0 bg-surface-container z-10 whitespace-nowrap text-base">
+    Castro, Facundo Nicolás
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#f87171] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="3.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#f87171] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="3.00">
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#fbbf24] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="4.50">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center bg-primary/5">
+    <input class="grade-input w-24 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#fb923c] placeholder:text-[#fb923c]/70 font-bold focus:bg-surface-bright focus:text-white outline-none border border-[#fb923c]/40" placeholder="Asignar" type="text">
+  </td>
+  <td class="py-3 px-3 text-center font-tabular-grade font-bold text-[#fb923c] text-lg">
+    3.75
+  </td>
+  <td class="py-3 px-4 text-center">
+    <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#f97316]/20 text-[#fb923c] font-label-md text-sm font-bold border border-[#f97316]/40">
+      <span class="w-2.5 h-2.5 rounded-full bg-[#fb923c]"></span>
+      A EXTRAORDINARIO
+    </span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <button class="p-1.5 rounded text-[#cbd5e1] hover:text-[#fbbf24] hover:bg-surface-bright transition-colors cursor-pointer" title="Ver observación" type="button">
+      <span class="material-symbols-outlined text-lg">chat_bubble_outline</span>
+    </button>
+  </td>
+</tr>
+<!-- Alumno 4: Reprobado / Libre -->
+<tr class="hover:bg-surface-container-high/60 transition-colors student-row" data-average="2.00" data-name="Díaz María Florencia" data-status="reprobado">
+  <td class="py-3 px-3 text-center font-label-md text-base text-[#e2e8f0] font-bold">04</td>
+  <td class="py-3 px-4 font-bold text-[#ffffff] sticky left-0 bg-surface-container z-10 whitespace-nowrap text-base">
+    Díaz, María Florencia
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#f87171] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="2.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#f87171] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="2.00">
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#f87171] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="2.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#94a3b8] focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="-">
+  </td>
+  <td class="py-3 px-3 text-center bg-primary/5">
+    <span class="text-[#f87171] font-label-md text-base font-bold">Inhabilitada</span>
+  </td>
+  <td class="py-3 px-3 text-center font-tabular-grade font-bold text-[#f87171] text-lg">
+    2.00
+  </td>
+  <td class="py-3 px-4 text-center">
+    <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#ef4444]/20 text-[#f87171] font-label-md text-sm font-bold border border-[#f87171]/40">
+      <span class="w-2.5 h-2.5 rounded-full bg-[#f87171]"></span>
+      LIBRE / REPROBADO
+    </span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <button class="p-1.5 rounded text-[#fbbf24] hover:bg-surface-bright transition-colors cursor-pointer" title="Nota docente: Abandonó cursada en mayo" type="button">
+      <span class="material-symbols-outlined text-lg">chat</span>
+    </button>
+  </td>
+</tr>
+<!-- Alumno 5: Promocional Directo con 10 -->
+<tr class="hover:bg-surface-container-high/60 transition-colors student-row" data-average="9.50" data-name="Fernández Agustín" data-status="promocional">
+  <td class="py-3 px-3 text-center font-label-md text-base text-[#e2e8f0] font-bold">05</td>
+  <td class="py-3 px-4 font-bold text-[#ffffff] sticky left-0 bg-surface-container z-10 whitespace-nowrap text-base">
+    Fernández, Agustín
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#4ade80] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="9.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#4ade80] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="10.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center bg-primary/5">
+    <span class="text-[#94a3b8] font-mono text-base font-bold">-</span>
+  </td>
+  <td class="py-3 px-3 text-center font-tabular-grade font-bold text-[#4ade80] text-lg">
+    9.50
+  </td>
+  <td class="py-3 px-4 text-center">
+    <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#22c55e]/20 text-[#4ade80] font-label-md text-sm font-bold border border-[#4ade80]/40">
+      <span class="w-2.5 h-2.5 rounded-full bg-[#4ade80]"></span>
+      PROMOCIONAL
+    </span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <button class="p-1.5 rounded text-[#fbbf24] hover:bg-surface-bright transition-colors cursor-pointer" title="Nota docente: Postulado para ayudantía de segunda" type="button">
+      <span class="material-symbols-outlined text-lg">chat</span>
+    </button>
+  </td>
+</tr>
+<!-- Alumno 6: Promocional -->
+<tr class="hover:bg-surface-container-high/60 transition-colors student-row" data-average="7.50" data-name="Giménez Luciana" data-status="promocional">
+  <td class="py-3 px-3 text-center font-label-md text-base text-[#e2e8f0] font-bold">06</td>
+  <td class="py-3 px-4 font-bold text-[#ffffff] sticky left-0 bg-surface-container z-10 whitespace-nowrap text-base">
+    Giménez, Luciana
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#4ade80] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="7.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#4ade80] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="8.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center bg-primary/5">
+    <span class="text-[#94a3b8] font-mono text-base font-bold">-</span>
+  </td>
+  <td class="py-3 px-3 text-center font-tabular-grade font-bold text-[#4ade80] text-lg">
+    7.50
+  </td>
+  <td class="py-3 px-4 text-center">
+    <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#22c55e]/20 text-[#4ade80] font-label-md text-sm font-bold border border-[#4ade80]/40">
+      <span class="w-2.5 h-2.5 rounded-full bg-[#4ade80]"></span>
+      PROMOCIONAL
+    </span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <button class="p-1.5 rounded text-[#cbd5e1] hover:text-[#fbbf24] hover:bg-surface-bright transition-colors cursor-pointer" type="button">
+      <span class="material-symbols-outlined text-lg">chat_bubble_outline</span>
+    </button>
+  </td>
+</tr>
+<!-- Alumno 7: Regular (Recuperó Parcial 2) -->
+<tr class="hover:bg-surface-container-high/60 transition-colors student-row" data-average="5.00" data-name="Herrera Martín" data-status="regular">
+  <td class="py-3 px-3 text-center font-label-md text-base text-[#e2e8f0] font-bold">07</td>
+  <td class="py-3 px-4 font-bold text-[#ffffff] sticky left-0 bg-surface-container z-10 whitespace-nowrap text-base">
+    Herrera, Martín
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#fbbf24] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="6.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#f87171] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="3.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#fbbf24] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="5.50">
+  </td>
+  <td class="py-3 px-3 text-center bg-primary/5">
+    <span class="text-[#94a3b8] font-mono text-base font-bold">-</span>
+  </td>
+  <td class="py-3 px-3 text-center font-tabular-grade font-bold text-[#fbbf24] text-lg">
+    5.75
+  </td>
+  <td class="py-3 px-4 text-center">
+    <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#fbbf24]/20 text-[#fbbf24] font-label-md text-sm font-bold border border-[#fbbf24]/40">
+      <span class="w-2.5 h-2.5 rounded-full bg-[#fbbf24]"></span>
+      REGULAR
+    </span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <button class="p-1.5 rounded text-[#cbd5e1] hover:text-[#fbbf24] hover:bg-surface-bright transition-colors cursor-pointer" type="button">
+      <span class="material-symbols-outlined text-lg">chat_bubble_outline</span>
+    </button>
+  </td>
+</tr>
+<!-- Alumno 8: Promocional -->
+<tr class="hover:bg-surface-container-high/60 transition-colors student-row" data-average="8.00" data-name="Ibarra Valentina" data-status="promocional">
+  <td class="py-3 px-3 text-center font-label-md text-base text-[#e2e8f0] font-bold">08</td>
+  <td class="py-3 px-4 font-bold text-[#ffffff] sticky left-0 bg-surface-container z-10 whitespace-nowrap text-base">
+    Ibarra, Valentina
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#4ade80] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="8.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#4ade80] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="8.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center bg-primary/5">
+    <span class="text-[#94a3b8] font-mono text-base font-bold">-</span>
+  </td>
+  <td class="py-3 px-3 text-center font-tabular-grade font-bold text-[#4ade80] text-lg">
+    8.00
+  </td>
+  <td class="py-3 px-4 text-center">
+    <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#22c55e]/20 text-[#4ade80] font-label-md text-sm font-bold border border-[#4ade80]/40">
+      <span class="w-2.5 h-2.5 rounded-full bg-[#4ade80]"></span>
+      PROMOCIONAL
+    </span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <button class="p-1.5 rounded text-[#cbd5e1] hover:text-[#fbbf24] hover:bg-surface-bright transition-colors cursor-pointer" type="button">
+      <span class="material-symbols-outlined text-lg">chat_bubble_outline</span>
+    </button>
+  </td>
+</tr>
+<!-- Alumno 9: Regular Directo -->
+<tr class="hover:bg-surface-container-high/60 transition-colors student-row" data-average="5.50" data-name="López Gonzalo Andrés" data-status="regular">
+  <td class="py-3 px-3 text-center font-label-md text-base text-[#e2e8f0] font-bold">09</td>
+  <td class="py-3 px-4 font-bold text-[#ffffff] sticky left-0 bg-surface-container z-10 whitespace-nowrap text-base">
+    López, Gonzalo Andrés
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#fbbf24] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="5.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#fbbf24] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="6.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center bg-primary/5">
+    <span class="text-[#94a3b8] font-mono text-base font-bold">-</span>
+  </td>
+  <td class="py-3 px-3 text-center font-tabular-grade font-bold text-[#fbbf24] text-lg">
+    5.50
+  </td>
+  <td class="py-3 px-4 text-center">
+    <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#fbbf24]/20 text-[#fbbf24] font-label-md text-sm font-bold border border-[#fbbf24]/40">
+      <span class="w-2.5 h-2.5 rounded-full bg-[#fbbf24]"></span>
+      REGULAR
+    </span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <button class="p-1.5 rounded text-[#cbd5e1] hover:text-[#fbbf24] hover:bg-surface-bright transition-colors cursor-pointer" type="button">
+      <span class="material-symbols-outlined text-lg">chat_bubble_outline</span>
+    </button>
+  </td>
+</tr>
+<!-- Alumno 10: Promocional -->
+<tr class="hover:bg-surface-container-high/60 transition-colors student-row" data-average="8.25" data-name="Mendoza Paula Rocío" data-status="promocional">
+  <td class="py-3 px-3 text-center font-label-md text-base text-[#e2e8f0] font-bold">10</td>
+  <td class="py-3 px-4 font-bold text-[#ffffff] sticky left-0 bg-surface-container z-10 whitespace-nowrap text-base">
+    Mendoza, Paula Rocío
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#4ade80] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="8.50">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#4ade80] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="8.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center bg-primary/5">
+    <span class="text-[#94a3b8] font-mono text-base font-bold">-</span>
+  </td>
+  <td class="py-3 px-3 text-center font-tabular-grade font-bold text-[#4ade80] text-lg">
+    8.25
+  </td>
+  <td class="py-3 px-4 text-center">
+    <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#22c55e]/20 text-[#4ade80] font-label-md text-sm font-bold border border-[#4ade80]/40">
+      <span class="w-2.5 h-2.5 rounded-full bg-[#4ade80]"></span>
+      PROMOCIONAL
+    </span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <button class="p-1.5 rounded text-[#fbbf24] hover:bg-surface-bright transition-colors cursor-pointer" title="Nota docente: Presentó proyecto opcional de grafos y Dijkstra" type="button">
+      <span class="material-symbols-outlined text-lg">chat</span>
+    </button>
+  </td>
+</tr>
+<!-- Alumno 11: A Extraordinario -->
+<tr class="hover:bg-surface-container-high/60 transition-colors student-row" data-average="3.25" data-name="Navarro Tomás Ezequiel" data-status="extraordinario">
+  <td class="py-3 px-3 text-center font-label-md text-base text-[#e2e8f0] font-bold">11</td>
+  <td class="py-3 px-4 font-bold text-[#ffffff] sticky left-0 bg-surface-container z-10 whitespace-nowrap text-base">
+    Navarro, Tomás Ezequiel
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#f87171] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="3.50">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#f87171] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="3.00">
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#fbbf24] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="4.00">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center bg-primary/5">
+    <input class="grade-input w-24 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#fb923c] placeholder:text-[#fb923c]/70 font-bold focus:bg-surface-bright focus:text-white outline-none border border-[#fb923c]/40" placeholder="Asignar" type="text">
+  </td>
+  <td class="py-3 px-3 text-center font-tabular-grade font-bold text-[#fb923c] text-lg">
+    3.50
+  </td>
+  <td class="py-3 px-4 text-center">
+    <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#f97316]/20 text-[#fb923c] font-label-md text-sm font-bold border border-[#f97316]/40">
+      <span class="w-2.5 h-2.5 rounded-full bg-[#fb923c]"></span>
+      A EXTRAORDINARIO
+    </span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <button class="p-1.5 rounded text-[#cbd5e1] hover:text-[#fbbf24] hover:bg-surface-bright transition-colors cursor-pointer" type="button">
+      <span class="material-symbols-outlined text-lg">chat_bubble_outline</span>
+    </button>
+  </td>
+</tr>
+<!-- Alumno 12: Reprobado Directo -->
+<tr class="hover:bg-surface-container-high/60 transition-colors student-row" data-average="1.50" data-name="Ortiz Santiago" data-status="reprobado">
+  <td class="py-3 px-3 text-center font-label-md text-base text-[#e2e8f0] font-bold">12</td>
+  <td class="py-3 px-4 font-bold text-[#ffffff] sticky left-0 bg-surface-container z-10 whitespace-nowrap text-base">
+    Ortiz, Santiago
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#f87171] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="1.50">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#f87171] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="1.00">
+  </td>
+  <td class="py-3 px-3 text-center">
+    <input class="grade-input w-20 h-9 text-center bg-surface-container-low rounded font-tabular-grade text-base text-[#f87171] font-bold focus:bg-surface-bright focus:text-white outline-none border border-outline-variant/30" type="text" value="Ausente">
+  </td>
+  <td class="py-3 px-3 text-center bg-surface-container-lowest/30">
+    <span class="text-[#94a3b8] font-bold text-base">-</span>
+  </td>
+  <td class="py-3 px-3 text-center bg-primary/5">
+    <span class="text-[#f87171] font-label-md text-base font-bold">Inhabilitado</span>
+  </td>
+  <td class="py-3 px-3 text-center font-tabular-grade font-bold text-[#f87171] text-lg">
+    1.25
+  </td>
+  <td class="py-3 px-4 text-center">
+    <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#ef4444]/20 text-[#f87171] font-label-md text-sm font-bold border border-[#f87171]/40">
+      <span class="w-2.5 h-2.5 rounded-full bg-[#f87171]"></span>
+      LIBRE / REPROBADO
+    </span>
+  </td>
+  <td class="py-3 px-3 text-center">
+    <button class="p-1.5 rounded text-[#cbd5e1] hover:text-[#fbbf24] hover:bg-surface-bright transition-colors cursor-pointer" type="button">
+      <span class="material-symbols-outlined text-lg">chat_bubble_outline</span>
+    </button>
+  </td>
+</tr></tbody>
+</table>
+</div>
+<!-- BARRA INFERIOR DE ATAJOS Y CONSEJOS OPERATIVOS -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm"><div class="flex items-center gap-space-sm">
+  <span class="material-symbols-outlined text-[#fbbf24] text-2xl font-bold">keyboard</span>
+  <span class="text-[#e2e8f0] font-medium text-base">
+    <strong class="text-[#ffffff] font-bold">Modo de Carga Rápida:</strong>
+    Use <kbd class="px-2 py-1 rounded bg-surface-container font-mono text-sm text-[#ffffff] font-bold border border-white/20">Tab</kbd> o <kbd class="px-2 py-1 rounded bg-surface-container font-mono text-sm text-[#ffffff] font-bold border border-white/20">↑</kbd><kbd class="px-2 py-1 rounded bg-surface-container font-mono text-sm text-[#ffffff] font-bold border border-white/20">↓</kbd> para moverse de celda y <kbd class="px-2 py-1 rounded bg-surface-container font-mono text-sm text-[#ffffff] font-bold border border-white/20">Enter</kbd> para fijar el cómputo.
+  </span>
+</div>
+<div class="flex items-center gap-space-md">
+  <div class="flex items-center gap-space-xs">
+    <span class="w-3 h-3 rounded-full bg-[#4ade80] animate-pulse"></span>
+    <span class="font-label-md text-base text-[#ffffff] font-bold">Cálculo en vivo activo</span>
+  </div>
+</div></div>
+</section>
+</div>
+<script>
+  // Interactividad básica para la búsqueda y filtrado de notas
+  (function() {
+    const searchInput = document.getElementById('studentSearch');
+    const sortSelect = document.getElementById('sortOrder');
+    const filterTabs = document.querySelectorAll('.filter-tab');
+    const tableBody = document.getElementById('studentsTableBody');
+    const rows = Array.from(tableBody.querySelectorAll('.student-row'));
+    const visibleCount = document.getElementById('visibleCount');
+    const saveButton = document.getElementById('saveButton');
+    const syncStatus = document.getElementById('syncStatus');
+
+    let currentFilter = 'all';
+
+    function updateView() {
+      const term = searchInput.value.toLowerCase().trim();
+      let shown = 0;
+
+      rows.forEach(row => {
+        const name = (row.dataset.name || '').toLowerCase();
+        const status = row.dataset.status || '';
+
+        const matchesSearch = name.includes(term);
+        const matchesFilter = (currentFilter === 'all') || (status === currentFilter);
+
+        if (matchesSearch && matchesFilter) {
+          row.style.display = '';
+          shown++;
+        } else {
+          row.style.display = 'none';
+        }
+      });
+
+      if (visibleCount) {
+        visibleCount.textContent = shown;
+      }
+    }
+
+    // Filtrado por botones de tabs
+    filterTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        filterTabs.forEach(t => {
+          t.classList.remove('bg-surface-bright', 'font-semibold');
+          t.classList.add('bg-surface-container-low');
+        });
+        tab.classList.add('bg-surface-bright', 'font-semibold');
+        tab.classList.remove('bg-surface-container-low');
+
+        currentFilter = tab.dataset.filter;
+        updateView();
+      });
+    });
+
+    // Búsqueda en vivo
+    if (searchInput) {
+      searchInput.addEventListener('input', updateView);
+    }
+
+    // Ordenamiento dinámico
+    if (sortSelect) {
+      sortSelect.addEventListener('change', () => {
+        const val = sortSelect.value;
+        const sorted = [...rows].sort((a, b) => {
+          if (val === 'az') return a.dataset.name.localeCompare(b.dataset.name);
+          if (val === 'za') return b.dataset.name.localeCompare(a.dataset.name);
+          if (val === 'high') return parseFloat(b.dataset.average) - parseFloat(a.dataset.average);
+          if (val === 'low') return parseFloat(a.dataset.average) - parseFloat(b.dataset.average);
+          return 0;
+        });
+        sorted.forEach(r => tableBody.appendChild(r));
+        updateView();
+      });
+    }
+
+    // Navegación con teclado en celdas de inputs
+    const inputs = Array.from(document.querySelectorAll('.grade-input'));
+    inputs.forEach((input, idx) => {
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight' || e.key === 'Enter') {
+          if (inputs[idx + 1]) {
+            e.preventDefault();
+            inputs[idx + 1].focus();
+            inputs[idx + 1].select();
+          }
+        } else if (e.key === 'ArrowLeft') {
+          if (inputs[idx - 1]) {
+            e.preventDefault();
+            inputs[idx - 1].focus();
+            inputs[idx - 1].select();
+          }
+        }
+      });
+    });
+
+    // Feedback visual al guardar
+    if (saveButton && syncStatus) {
+      saveButton.addEventListener('click', () => {
+        const originalText = saveButton.innerHTML;
+        saveButton.innerHTML = `<span class="material-symbols-outlined text-lg animate-spin">sync</span> Guardando...`;
+        setTimeout(() => {
+          saveButton.innerHTML = `<span class="material-symbols-outlined text-lg">done_all</span> ¡Guardado con Éxito!`;
+          syncStatus.textContent = 'Sincronizado: Recién guardado por el usuario';
+          setTimeout(() => {
+            saveButton.innerHTML = originalText;
+          }, 2000);
+        }, 600);
+      });
+    }
+  })();
+</script></main><footer class="w-full bg-surface-container-lowest border-t border-outline-variant/20 py-space-lg"><div class="w-full px-margin-lg flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant"><div class="flex items-center gap-space-sm"><span class="font-label-md text-label-md text-on-surface font-semibold">Cátedra Digital</span><span class="text-xs text-outline">•</span><span class="font-body-sm text-body-sm text-on-surface-variant">Sistema de Gestión Académica y Cierre de Actas</span></div><div class="flex items-center gap-space-lg"><span class="font-label-sm text-label-sm text-on-surface-variant">© 2025 Universidad Nacional. Todos los derechos reservados.</span></div></div></footer>
+
+</body></html>

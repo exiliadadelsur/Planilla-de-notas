@@ -1,0 +1,536 @@
+<!DOCTYPE html><html class="dark" lang="es"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { 'colors': { 'on-error': '#690005', 'on-primary-fixed': '#2a1800', 'surface-container-highest': '#43311a', 'surface-dim': '#1e1001', 'secondary-fixed-dim': '#e6c18b', 'on-secondary': '#422c03', 'tertiary-fixed-dim': '#fcba66', 'background': '#1e1001', 'surface-container-lowest': '#180b00', 'secondary': '#e6c18b', 'on-secondary-container': '#d7b37e', 'surface-container': '#2c1d07', 'on-tertiary': '#472a00', 'on-primary-container': '#6d4500', 'on-primary-fixed-variant': '#633f00', 'on-secondary-fixed-variant': '#5b4218', 'surface': '#1e1001', 'on-error-container': '#ffdad6', 'on-tertiary-fixed': '#2a1700', 'surface-variant': '#43311a', 'primary': '#ffd49e', 'on-surface': '#fcdebc', 'surface-container-low': '#271905', 'error-container': '#93000a', 'outline-variant': '#504538', 'inverse-surface': '#fcdebc', 'inverse-on-surface': '#3f2d16', 'tertiary-fixed': '#ffddb8', 'tertiary-container': '#f4b260', 'error': '#ffb4ab', 'inverse-primary': '#805613', 'on-tertiary-fixed-variant': '#653e00', 'on-primary': '#462b00', 'surface-bright': '#48361e', 'surface-tint': '#f5bc70', 'tertiary': '#ffd3a1', 'primary-fixed': '#ffddb5', 'primary-fixed-dim': '#f5bc70', 'surface-container-high': '#382711', 'secondary-fixed': '#ffddaf', 'on-background': '#fcdebc', 'on-surface-variant': '#d4c4b3', 'secondary-container': '#5e451a', 'outline': '#9c8e7f', 'on-secondary-fixed': '#281800', 'primary-container': '#edb56a', 'on-tertiary-container': '#6e4400' }, 'borderRadius': { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, 'spacing': { 'space-lg': '1.25rem', 'margin-md': '1.5rem', 'space-sm': '0.5rem', 'space-xs': '0.25rem', 'gutter': '1rem', 'margin': '1rem', 'margin-lg': '2.5rem', 'gutter-lg': '1.5rem', 'space-xl': '2rem', 'space-md': '0.75rem' }, 'fontFamily': { 'label-md': [ 'Roboto Flex' ], 'headline-lg': [ 'Roboto Flex' ], 'title-md': [ 'Roboto Flex' ], 'label-lg': [ 'Roboto Flex' ], 'body-md': [ 'Roboto Flex' ], 'display-lg': [ 'Roboto Flex' ], 'headline-sm': [ 'Roboto Flex' ], 'tabular-grade': [ 'Roboto Flex' ], 'headline-md': [ 'Roboto Flex' ], 'body-sm': [ 'Roboto Flex' ], 'headline-lg-mobile': [ 'Roboto Flex' ], 'label-sm': [ 'Roboto Flex' ], 'body-lg': [ 'Roboto Flex' ] }, 'fontSize': { 'label-md': [ '12px', { 'lineHeight': '16px', 'letterSpacing': '0.02em', 'fontWeight': '500' } ], 'headline-lg': [ '32px', { 'lineHeight': '40px', 'letterSpacing': '-0.01em', 'fontWeight': '700' } ], 'title-md': [ '16px', { 'lineHeight': '24px', 'fontWeight': '600' } ], 'label-lg': [ '14px', { 'lineHeight': '20px', 'letterSpacing': '0.01em', 'fontWeight': '600' } ], 'body-md': [ '14px', { 'lineHeight': '20px', 'fontWeight': '400' } ], 'display-lg': [ '40px', { 'lineHeight': '48px', 'letterSpacing': '-0.02em', 'fontWeight': '700' } ], 'headline-sm': [ '20px', { 'lineHeight': '28px', 'fontWeight': '600' } ], 'tabular-grade': [ '15px', { 'lineHeight': '20px', 'letterSpacing': '0.05em', 'fontWeight': '600' } ], 'headline-md': [ '24px', { 'lineHeight': '32px', 'fontWeight': '600' } ], 'body-sm': [ '12px', { 'lineHeight': '16px', 'fontWeight': '400' } ], 'headline-lg-mobile': [ '26px', { 'lineHeight': '34px', 'fontWeight': '700' } ], 'label-sm': [ '11px', { 'lineHeight': '14px', 'letterSpacing': '0.03em', 'fontWeight': '500' } ], 'body-lg': [ '16px', { 'lineHeight': '24px', 'fontWeight': '400' } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary selection:text-on-primary"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-high/95 backdrop-blur-md border-b border-primary/20"><div class="h-16 w-full px-margin-lg flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md"><img alt="Logo Cátedra Digital" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBoFwXrcGygADeUB5o3ibZ8anW9E48eKSWhOW7BNpRD3UWPtRSCRXpMwtp-Abvz2_GrM39gwjpoM87s-xDPR4m4b2grlsSZuUhnkHvz-ZTwSQD6jiqTbl70v9fC7a5xz2yINwhpBTjShrMuVMqxMP6l7rnx5ZESj6pmjXBB_xq0EI8U7abkz4OD3ji8OaWWnFup2BdrEJ7CGWnuXu9ON21TA8JksktwdniraQECXc8i"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">Cátedra</span><span class="font-label-sm text-label-sm text-primary tracking-wide leading-none mt-space-xs">Portal Docente Universitario</span></div></div><nav class="hidden xl:flex items-center gap-space-lg h-full" data-active-classes="text-primary font-title-md border-b-2 border-primary"><a aria-current="page" class="h-full flex items-center px-space-xs transition-colors text-primary font-title-md border-b-2 border-primary" data-path="mis-cursos" href="#">Mis Cursos</a><a class="h-full flex items-center px-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="planillas-de-calificacion" href="#">Planillas de Calificación</a><a class="h-full flex items-center px-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="metricas-y-estadisticas" href="#">Métricas &amp; Estadísticas</a><a class="h-full flex items-center px-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="calendario-academico" href="#">Calendario Académico</a></nav><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center bg-surface-container-low px-space-md py-space-xs rounded-lg border border-outline-variant/40"><span class="material-symbols-outlined text-primary text-sm mr-space-xs">event_note</span><span class="font-label-sm text-label-sm text-on-surface-variant">Ciclo Lectivo 2025 - 1° Cuatrimestre</span></div><button aria-label="Notificaciones académicas" class="relative p-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-primary ring-2 ring-surface-container-high"></span></button><div class="flex items-center gap-space-sm pl-space-sm border-l border-outline-variant/40"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3-paOqE2kDogU4E5eVxQqtLvSHu5kg6qB20Qfz34J1NGhGBvUYn4aMAKSd1LOnOuJLVy6gEhCQTwjhZTSA8Mk-MeamJsGBvsW8SicL_P52jSEsv1mV4plU0-7WgV0FeAjO249PX-nMrnwtXL8BB-UpTVRtDHMxH1WV4S5XobjT0xpX2jOTCBceTlH2hZdpFtgNbr9u5b_3_7DvW_4erCSX5jx7UPAg0KhM-TWFnV-"><div class="hidden lg:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Prof. Mariana Valenzuela</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Docente Titular</span></div></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Subtle Ambient Glow -->
+<div class="relative w-full overflow-hidden px-margin md:px-margin-lg py-space-lg">
+<div class="absolute -top-32 -left-20 w-96 h-96 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/3 -right-20 w-[420px] h-[420px] bg-secondary-container/30 rounded-full blur-3xl pointer-events-none"></div>
+<!-- BANNER DE BIENVENIDA Y ESTADO GENERAL -->
+<section class="relative w-full rounded-xl bg-surface-container p-space-lg md:p-space-xl shadow-xl overflow-hidden mb-space-xl">
+<div class="absolute right-0 top-0 bottom-0 w-1/3 opacity-10 pointer-events-none flex items-center justify-end pr-space-lg">
+<span class="material-symbols-outlined text-[240px] text-primary select-none">account_balance</span>
+</div>
+<div class="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-space-lg">
+<div class="max-w-3xl">
+<div class="flex items-center gap-space-xs text-primary font-label-md text-label-md mb-space-xs tracking-wider uppercase">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span>Panel Oficial de Calificación · Período Regular</span>
+</div>
+<h1 class="font-headline-lg text-on-surface tracking-tight text-display-lg" style="opacity: 0;">Gestión de Cursada y Calificaciones</h1>
+<p class="font-body-lg text-on-surface-variant mt-space-xs text-lg">
+            Ciclo Lectivo 2025 · 1° Cuatrimestre <span class="text-outline">•</span> Centralice parciales, recuperatorios y regularidad en un solo entorno
+          </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm pt-space-xs lg:pt-0">
+<button class="inline-flex items-center gap-space-xs bg-primary-container hover:bg-tertiary-container text-on-primary-container font-label-lg text-label-lg font-bold px-space-md py-space-sm rounded-lg shadow-md transition-all hover:shadow-primary/20" type="button">
+<span class="material-symbols-outlined text-lg">upload_file</span>
+<span>Importar Planilla de Alumnado</span>
+</button>
+<button class="inline-flex items-center gap-space-xs bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-lg text-label-lg px-space-md py-space-sm rounded-lg shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-lg text-primary">download</span>
+<span>Exportar Actas a Rectorado (PDF/Excel)</span>
+</button>
+</div>
+</div>
+</section>
+<!-- RESUMEN GLOBAL DE CURSADA (KPIs Y ESTADÍSTICAS) -->
+
+<!-- FILTROS Y BÚSQUEDA DE COMISIONES -->
+<section class="w-full mb-space-lg flex flex-col md:flex-row items-stretch md:items-center justify-between gap-space-md">
+<div class="relative flex-1 max-w-md">
+<span class="material-symbols-outlined absolute left-space-md top-1/2 -translate-y-1/2 text-primary text-lg pointer-events-none">search</span>
+<input class="w-full bg-surface-container text-on-surface placeholder:text-on-surface-variant/70 font-body-md pl-10 pr-space-md py-space-sm rounded-lg focus:outline-none focus:ring-2 focus:ring-primary shadow-sm text-body-lg" id="course-search-input" placeholder="Buscar por materia (ej. Algoritmos) o código (2K1)..." type="text">
+</div>
+<!-- Pill Filters -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 md:pb-0" id="filter-container">
+<button class="filter-btn px-space-md py-space-xs rounded-lg font-label-md whitespace-nowrap bg-primary-container text-on-primary-container font-semibold transition-colors text-label-lg" data-filter="all" type="button">
+          Todas las comisiones (4)
+        </button>
+<button class="filter-btn px-space-md py-space-xs rounded-lg font-label-md whitespace-nowrap bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors text-label-lg" data-filter="pending" type="button">
+          Notas pendientes de cierre
+        </button>
+<button class="filter-btn px-space-md py-space-xs rounded-lg font-label-md whitespace-nowrap bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors text-label-lg" data-filter="p1" type="button">
+          1° Parcial completado
+        </button>
+<button class="filter-btn px-space-md py-space-xs rounded-lg font-label-md whitespace-nowrap bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors text-label-lg" data-filter="recup" type="button">
+          Recuperatorios por calificar
+        </button>
+</div>
+</section>
+<!-- GRILLA DE CURSOS / CÁTEDRAS A CARGO -->
+<section class="w-full grid grid-cols-1 lg:grid-cols-2 gap-space-lg mb-space-xl" id="course-cards-container"><!-- CARD 1 (CURSO ACTIVO PRINCIPAL) -->
+<article class="course-card bg-surface-container rounded-xl p-space-lg shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-card-id="1" data-status="pending">
+<div>
+<!-- Header Card -->
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs mb-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest text-[#ffd49e] font-label-sm font-bold tracking-wide">CS-204</span>
+<span class="font-label-sm text-[#f1f5f9] font-medium">Comisión 2K1</span>
+<span class="text-[#9c8e7f]">•</span>
+<span class="font-label-sm text-[#f1f5f9] font-medium">Turno Noche</span>
+</div>
+<h3 class="font-headline-sm font-bold leading-tight text-headline-md" style="color: rgb(255, 255, 255);">
+                Algoritmos y Estructuras de Datos II
+              </h3>
+</div>
+<span class="p-space-xs rounded-lg bg-surface-container-high text-[#ffd49e] flex-shrink-0" title="Aula Magna 3">
+<span class="material-symbols-outlined text-lg">meeting_room</span>
+</span>
+</div>
+<!-- Metadata -->
+<div class="flex flex-wrap items-center gap-y-1 gap-x-space-md mt-space-sm pb-space-md text-body-md" style="color: rgb(241, 245, 249);">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">schedule</span>
+<span class="font-medium">Martes y Jueves 18:30 a 22:00 hs</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">pin_drop</span>
+<span class="font-medium">Aula Magna 3</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">school</span>
+<span class="font-bold" style="color: #ffffff;">38 Alumnos inscriptos</span>
+</div>
+</div>
+<!-- Alerta de Estado -->
+<div class="mt-space-xs bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between border border-[#fb923c]/30">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-lg animate-pulse" style="color: #fb923c;">priority_high</span>
+<span class="font-label-md font-bold" style="color: #fbbf24;">2° Parcial pendiente de carga</span>
+</div>
+<span class="font-label-sm font-semibold" style="color: #f1f5f9;">Vence en 48 hs</span>
+</div>
+<!-- Breakdown Cursada -->
+<div class="grid grid-cols-3 gap-space-xs mt-space-md text-center">
+<div class="bg-surface-container-low p-space-xs rounded border border-white/5">
+<span class="font-tabular-grade text-tabular-grade font-bold block" style="color: #4ade80;">18</span>
+<span class="font-label-sm font-medium" style="color: #f1f5f9;">Promoción</span>
+</div>
+<div class="bg-surface-container-low p-space-xs rounded border border-white/5">
+<span class="font-tabular-grade text-tabular-grade font-bold block" style="color: #fbbf24;">14</span>
+<span class="font-label-sm font-medium" style="color: #f1f5f9;">Regulares</span>
+</div>
+<div class="bg-surface-container-low p-space-xs rounded border border-white/5">
+<span class="font-tabular-grade text-tabular-grade font-bold block" style="color: #ffb4ab;">6</span>
+<span class="font-label-sm font-medium" style="color: #f1f5f9;">En Recup.</span>
+</div>
+</div>
+<!-- Barra de Progreso de Carga -->
+<div class="mt-space-md">
+<div class="flex justify-between items-center font-label-sm mb-1">
+<span style="color: #f1f5f9;">Actas cargadas al sistema</span>
+<span class="font-bold" style="color: #ffd49e;">65% completado</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 65%;"></div>
+</div>
+</div>
+</div>
+<!-- Acciones CTA -->
+<div class="mt-space-lg pt-space-md flex flex-wrap items-center justify-between gap-space-sm">
+<a class="inline-flex items-center gap-space-xs bg-primary-container hover:bg-tertiary-container text-[#462b00] font-label-md font-bold px-space-md py-space-sm rounded-lg shadow-md transition-all hover:scale-[1.02]" href="#">
+<span class="material-symbols-outlined text-base">edit_note</span>
+<span>Cargar Notas de la Comisión</span>
+</a>
+<button class="inline-flex items-center gap-1 font-label-md hover:text-[#ffd49e] transition-colors py-space-sm px-space-xs font-semibold" style="color: #ffffff;" type="button">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">insert_chart</span>
+<span>Ver Estadísticas</span>
+</button>
+</div>
+</article>
+<!-- CARD 2 -->
+<article class="course-card bg-surface-container rounded-xl p-space-lg shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-card-id="2" data-status="p1">
+<div>
+<!-- Header Card -->
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs mb-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest text-[#ffd49e] font-label-sm font-bold tracking-wide">CS-301</span>
+<span class="font-label-sm text-[#f1f5f9] font-medium">Comisión 3K4</span>
+<span class="text-[#9c8e7f]">•</span>
+<span class="font-label-sm text-[#f1f5f9] font-medium">Turno Tarde</span>
+</div>
+<h3 class="font-headline-sm font-bold leading-tight text-headline-md" style="color: rgb(255, 255, 255);">
+                Bases de Datos Relacionales y NoSQL
+              </h3>
+</div>
+<span class="p-space-xs rounded-lg bg-surface-container-high text-[#ffd49e] flex-shrink-0" title="Laboratorio 4">
+<span class="material-symbols-outlined text-lg">computer</span>
+</span>
+</div>
+<!-- Metadata -->
+<div class="flex flex-wrap items-center gap-y-1 gap-x-space-md mt-space-sm pb-space-md text-body-md" style="color: rgb(241, 245, 249);">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">schedule</span>
+<span class="font-medium">Miércoles 14:00 a 18:00 hs</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">pin_drop</span>
+<span class="font-medium">Laboratorio 4</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">school</span>
+<span class="font-bold" style="color: #ffffff;">42 Alumnos inscriptos</span>
+</div>
+</div>
+<!-- Estado -->
+<div class="mt-space-xs bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between border border-[#4ade80]/30">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-lg" style="color: #4ade80;">check_circle</span>
+<span class="font-label-md font-semibold" style="color: #ffffff;">1° Parcial y Recup. 1 Cerrados</span>
+</div>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-label-sm font-semibold" style="color: #4ade80;">Al día</span>
+</div>
+<!-- Breakdown Cursada -->
+<div class="grid grid-cols-3 gap-space-xs mt-space-md text-center">
+<div class="bg-surface-container-low p-space-xs rounded border border-white/5">
+<span class="font-tabular-grade text-tabular-grade font-bold block" style="color: #4ade80;">24</span>
+<span class="font-label-sm font-medium" style="color: #f1f5f9;">Promoción</span>
+</div>
+<div class="bg-surface-container-low p-space-xs rounded border border-white/5">
+<span class="font-tabular-grade text-tabular-grade font-bold block" style="color: #fbbf24;">15</span>
+<span class="font-label-sm font-medium" style="color: #f1f5f9;">Regulares</span>
+</div>
+<div class="bg-surface-container-low p-space-xs rounded border border-white/5">
+<span class="font-tabular-grade text-tabular-grade font-bold block" style="color: #ffb4ab;">3</span>
+<span class="font-label-sm font-medium" style="color: #f1f5f9;">Reprobados</span>
+</div>
+</div>
+<!-- Progreso -->
+<div class="mt-space-md">
+<div class="flex justify-between items-center font-label-sm mb-1">
+<span style="color: #f1f5f9;">Actas cargadas al sistema</span>
+<span class="font-bold" style="color: #ffd49e;">80% completado</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 80%;"></div>
+</div>
+</div>
+</div>
+<!-- Acciones CTA -->
+<div class="mt-space-lg pt-space-md flex flex-wrap items-center justify-between gap-space-sm">
+<a class="inline-flex items-center gap-space-xs bg-primary-container hover:bg-tertiary-container text-[#462b00] font-label-md font-bold px-space-md py-space-sm rounded-lg shadow-sm transition-all" href="#">
+<span class="material-symbols-outlined text-base">edit_note</span>
+<span>Cargar Notas de la Comisión</span>
+</a>
+<button class="inline-flex items-center gap-1 font-label-md hover:text-[#ffd49e] transition-colors py-space-sm px-space-xs font-semibold" style="color: #ffffff;" type="button">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">insert_chart</span>
+<span>Ver Estadísticas</span>
+</button>
+</div>
+</article>
+<!-- CARD 3 -->
+<article class="course-card bg-surface-container rounded-xl p-space-lg shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-card-id="3" data-status="recup">
+<div>
+<!-- Header Card -->
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs mb-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest text-[#ffd49e] font-label-sm font-bold tracking-wide">CS-408</span>
+<span class="font-label-sm text-[#f1f5f9] font-medium">Comisión 4K2</span>
+<span class="text-[#9c8e7f]">•</span>
+<span class="font-label-sm text-[#f1f5f9] font-medium">Turno Mañana</span>
+</div>
+<h3 class="font-headline-sm font-bold leading-tight text-headline-md" style="color: rgb(255, 255, 255);">
+                Arquitectura de Software y Cloud
+              </h3>
+</div>
+<span class="p-space-xs rounded-lg bg-surface-container-high text-[#ffd49e] flex-shrink-0" title="Aula 12">
+<span class="material-symbols-outlined text-lg">domain</span>
+</span>
+</div>
+<!-- Metadata -->
+<div class="flex flex-wrap items-center gap-y-1 gap-x-space-md mt-space-sm pb-space-md text-body-md" style="color: rgb(241, 245, 249);">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">schedule</span>
+<span class="font-medium">Lunes y Viernes 08:00 a 11:30 hs</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">pin_drop</span>
+<span class="font-medium">Aula 12</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">school</span>
+<span class="font-bold" style="color: #ffffff;">32 Alumnos inscriptos</span>
+</div>
+</div>
+<!-- Estado -->
+<div class="mt-space-xs bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between border border-[#fbbf24]/30">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-lg" style="color: #fbbf24;">event_available</span>
+<span class="font-label-md font-semibold" style="color: #ffffff;">Carga de Extraordinario Abierta</span>
+</div>
+<span class="font-label-sm font-bold" style="color: #fbbf24;">2 en examen</span>
+</div>
+<!-- Breakdown Cursada -->
+<div class="grid grid-cols-3 gap-space-xs mt-space-md text-center">
+<div class="bg-surface-container-low p-space-xs rounded border border-white/5">
+<span class="font-tabular-grade text-tabular-grade font-bold block" style="color: #4ade80;">22</span>
+<span class="font-label-sm font-medium" style="color: #f1f5f9;">Promoción</span>
+</div>
+<div class="bg-surface-container-low p-space-xs rounded border border-white/5">
+<span class="font-tabular-grade text-tabular-grade font-bold block" style="color: #fbbf24;">8</span>
+<span class="font-label-sm font-medium" style="color: #f1f5f9;">Regulares</span>
+</div>
+<div class="bg-surface-container-low p-space-xs rounded border border-white/5">
+<span class="font-tabular-grade text-tabular-grade font-bold block" style="color: #ffb4ab;">2</span>
+<span class="font-label-sm font-medium" style="color: #f1f5f9;">Extraordinario</span>
+</div>
+</div>
+<!-- Progreso -->
+<div class="mt-space-md">
+<div class="flex justify-between items-center font-label-sm mb-1">
+<span style="color: #f1f5f9;">Actas cargadas al sistema</span>
+<span class="font-bold" style="color: #ffd49e;">90% completado</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 90%;"></div>
+</div>
+</div>
+</div>
+<!-- Acciones CTA -->
+<div class="mt-space-lg pt-space-md flex flex-wrap items-center justify-between gap-space-sm">
+<a class="inline-flex items-center gap-space-xs bg-primary-container hover:bg-tertiary-container text-[#462b00] font-label-md font-bold px-space-md py-space-sm rounded-lg shadow-sm transition-all" href="#">
+<span class="material-symbols-outlined text-base">edit_note</span>
+<span>Cargar Notas de la Comisión</span>
+</a>
+<button class="inline-flex items-center gap-1 font-label-md hover:text-[#ffd49e] transition-colors py-space-sm px-space-xs font-semibold" style="color: #ffffff;" type="button">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">insert_chart</span>
+<span>Ver Estadísticas</span>
+</button>
+</div>
+</article>
+<!-- CARD 4 -->
+<article class="course-card bg-surface-container rounded-xl p-space-lg shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-card-id="4" data-status="p1">
+<div>
+<!-- Header Card -->
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs mb-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest text-[#ffd49e] font-label-sm font-bold tracking-wide">CS-510</span>
+<span class="font-label-sm text-[#f1f5f9] font-medium">Comisión 5K1</span>
+<span class="text-[#9c8e7f]">•</span>
+<span class="font-label-sm text-[#f1f5f9] font-medium">Seminario Híbrido</span>
+</div>
+<h3 class="font-headline-sm font-bold leading-tight text-headline-md" style="color: rgb(255, 255, 255);">
+                Taller de Práctica Profesional Supervisada
+              </h3>
+</div>
+<span class="p-space-xs rounded-lg bg-surface-container-high text-[#4ade80] flex-shrink-0" title="Al día">
+<span class="material-symbols-outlined text-lg">verified</span>
+</span>
+</div>
+<!-- Metadata -->
+<div class="flex flex-wrap items-center gap-y-1 gap-x-space-md mt-space-sm pb-space-md text-body-md" style="color: rgb(241, 245, 249);">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">schedule</span>
+<span class="font-medium">Sábados 09:00 a 13:00 hs</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">wifi</span>
+<span class="font-medium">Modalidad Híbrida</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">school</span>
+<span class="font-bold" style="color: #ffffff;">30 Alumnos inscriptos</span>
+</div>
+</div>
+<!-- Estado -->
+<div class="mt-space-xs bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between border border-[#4ade80]/30">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-lg" style="color: #4ade80;">done_all</span>
+<span class="font-label-md font-bold" style="color: #4ade80;">100% Calificaciones al día</span>
+</div>
+<span class="font-label-sm font-medium" style="color: #f1f5f9;">Sin actas pendientes</span>
+</div>
+<!-- Breakdown Cursada -->
+<div class="grid grid-cols-3 gap-space-xs mt-space-md text-center">
+<div class="bg-surface-container-low p-space-xs rounded border border-white/5">
+<span class="font-tabular-grade text-tabular-grade font-bold block" style="color: #4ade80;">21</span>
+<span class="font-label-sm font-medium" style="color: #f1f5f9;">Promoción</span>
+</div>
+<div class="bg-surface-container-low p-space-xs rounded border border-white/5">
+<span class="font-tabular-grade text-tabular-grade font-bold block" style="color: #fbbf24;">8</span>
+<span class="font-label-sm font-medium" style="color: #f1f5f9;">Regulares</span>
+</div>
+<div class="bg-surface-container-low p-space-xs rounded border border-white/5">
+<span class="font-tabular-grade text-tabular-grade font-bold block" style="color: #ffb4ab;">1</span>
+<span class="font-label-sm font-medium" style="color: #f1f5f9;">Sin regularizar</span>
+</div>
+</div>
+<!-- Progreso -->
+<div class="mt-space-md">
+<div class="flex justify-between items-center font-label-sm mb-1">
+<span style="color: #f1f5f9;">Actas cargadas al sistema</span>
+<span class="font-bold" style="color: #4ade80;">100% completado</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full rounded-full" style="width: 100%; background-color: #4ade80;"></div>
+</div>
+</div>
+</div>
+<!-- Acciones CTA -->
+<div class="mt-space-lg pt-space-md flex flex-wrap items-center justify-between gap-space-sm">
+<a class="inline-flex items-center gap-space-xs bg-primary-container hover:bg-tertiary-container text-[#462b00] font-label-md font-bold px-space-md py-space-sm rounded-lg shadow-sm transition-all" href="#">
+<span class="material-symbols-outlined text-base">visibility</span>
+<span>Ver Planilla de Calificaciones</span>
+</a>
+<button class="inline-flex items-center gap-1 font-label-md hover:text-[#ffd49e] transition-colors py-space-sm px-space-xs font-semibold" style="color: #ffffff;" type="button">
+<span class="material-symbols-outlined text-base text-[#ffd49e]">insert_chart</span>
+<span>Ver Estadísticas</span>
+</button>
+</div>
+</article></section>
+<!-- ACCESOS DIRECTOS Y HERRAMIENTAS DE PRÁCTICA DOCENTE -->
+<section class="w-full grid grid-cols-1 md:grid-cols-3 gap-space-lg mb-space-lg"><!-- Panel 1: Calendario de Cierre de Actas -->
+<div class="bg-surface-container p-space-lg rounded-xl shadow-md flex flex-col justify-between border border-white/5">
+<div>
+<div class="flex items-center gap-space-xs text-[#ffd49e] mb-space-sm">
+<span class="material-symbols-outlined text-xl text-[#ffd49e]">event_busy</span>
+<h4 class="font-title-md font-bold text-headline-sm" style="color: rgb(255, 255, 255);">Cierre de Actas Oficiales</h4>
+</div>
+<p class="font-body-sm mb-space-md font-normal text-body-md" style="color: rgb(241, 245, 249);">
+            Fechas límite fijadas por Secretaría Académica para el primer cuatrimestre 2025.
+          </p>
+<ul class="space-y-space-xs font-body-sm text-body-sm">
+<li class="flex items-center justify-between p-space-xs rounded bg-surface-container-low border border-white/5">
+<span class="font-medium" style="color: #ffffff;">Cierre 2° Parcial / Recup.</span>
+<span class="font-bold" style="color: #ffd49e;">05 de Julio</span>
+</li>
+<li class="flex items-center justify-between p-space-xs rounded bg-surface-container-low border border-white/5">
+<span class="font-medium" style="color: #ffffff;">Actas de Regularidad</span>
+<span class="font-bold" style="color: #ffd49e;">12 de Julio</span>
+</li>
+<li class="flex items-center justify-between p-space-xs rounded bg-surface-container-low border border-white/5">
+<span class="font-medium" style="color: #ffffff;">Exámenes Extraordinarios</span>
+<span class="font-bold" style="color: #ffd49e;">19 de Julio</span>
+</li>
+</ul>
+</div>
+<button class="mt-space-md inline-flex items-center gap-space-xs font-label-md hover:underline font-bold text-label-lg" style="color: rgb(255, 212, 158);" type="button">
+<span class="material-symbols-outlined text-sm text-[#ffd49e]">calendar_month</span>
+<span>Sincronizar con Google Calendar</span>
+</button>
+</div>
+<!-- Panel 2: Rúbricas de Evaluación Vigentes -->
+<div class="bg-surface-container p-space-lg rounded-xl shadow-md flex flex-col justify-between border border-white/5">
+<div>
+<div class="flex items-center gap-space-xs text-[#ffd49e] mb-space-sm">
+<span class="material-symbols-outlined text-xl text-[#ffd49e]">rule</span>
+<h4 class="font-title-md font-bold text-headline-sm" style="color: rgb(255, 255, 255);">Rúbricas de Evaluación Vigentes</h4>
+</div>
+<p class="font-body-sm mb-space-md font-normal text-body-md" style="color: rgb(241, 245, 249);">
+            Criterios de acreditación y ponderación según resolución de Consejo Departamental.
+          </p>
+<div class="space-y-space-xs font-body-sm text-body-sm">
+<div class="p-space-xs rounded bg-surface-container-low flex items-start gap-space-xs border border-white/5">
+<span class="material-symbols-outlined text-sm mt-0.5" style="color: #4ade80;">check</span>
+<div>
+<span class="font-bold" style="color: #ffffff;">Régimen de Promoción:</span>
+<span style="color: #f1f5f9;"> Promedio general ≥ 7 (siete), ningún parcial menor a 6.</span>
+</div>
+</div>
+<div class="p-space-xs rounded bg-surface-container-low flex items-start gap-space-xs border border-white/5">
+<span class="material-symbols-outlined text-sm mt-0.5" style="color: #ffd49e;">check</span>
+<div>
+<span class="font-bold" style="color: #ffffff;">Régimen Regular:</span>
+<span style="color: #f1f5f9;"> Nota mínima 4 (cuatro) y asistencia ≥ 75%.</span>
+</div>
+</div>
+</div>
+</div>
+<button class="mt-space-md inline-flex items-center gap-space-xs font-label-md hover:underline font-bold text-label-lg" style="color: rgb(255, 212, 158);" type="button">
+<span class="material-symbols-outlined text-sm text-[#ffd49e]">download</span>
+<span>Descargar Estatuto de Acreditación (PDF)</span>
+</button>
+</div>
+<!-- Panel 3: Historial y Auditoría -->
+<div class="bg-surface-container p-space-lg rounded-xl shadow-md flex flex-col justify-between border border-white/5">
+<div>
+<div class="flex items-center gap-space-xs text-[#ffd49e] mb-space-sm">
+<span class="material-symbols-outlined text-xl text-[#ffd49e]">history_edu</span>
+<h4 class="font-title-md font-bold text-headline-sm" style="color: rgb(255, 255, 255);">Historial de Modificaciones</h4>
+</div>
+<p class="font-body-sm mb-space-md font-normal text-body-md" style="color: rgb(241, 245, 249);">
+            Trazabilidad segura sin papeles para auditoría interna y revisiones docentes.
+          </p>
+<div class="space-y-space-xs font-label-sm text-label-sm">
+<div class="p-space-xs rounded bg-surface-container-low flex items-center justify-between border border-white/5">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span class="font-bold" style="color: #ffffff;">Comisión 2K1 · 1° Parcial</span>
+</div>
+<span class="font-medium" style="color: #f1f5f9;">Ayer 19:40 hs</span>
+</div>
+<div class="p-space-xs rounded bg-surface-container-low flex items-center justify-between border border-white/5">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span class="font-bold" style="color: #ffffff;">Comisión 3K4 · Recup. 1</span>
+</div>
+<span class="font-medium" style="color: #f1f5f9;">24 Jun 11:15 hs</span>
+</div>
+<div class="p-space-xs rounded bg-surface-container-low flex items-center justify-between border border-white/5">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span class="font-bold" style="color: #ffffff;">Comisión 5K1 · Cierre Final</span>
+</div>
+<span class="font-medium" style="color: #f1f5f9;">21 Jun 16:02 hs</span>
+</div>
+</div>
+</div>
+<button class="mt-space-md inline-flex items-center gap-space-xs font-label-md hover:underline font-bold text-label-lg" style="color: rgb(255, 212, 158);" type="button">
+<span class="material-symbols-outlined text-sm text-[#ffd49e]">security</span>
+<span>Ver Registro Completo de Auditoría</span>
+</button>
+</div></section>
+</div>
+</div>
+<script>
+  // Simple client-side search & filtering micro-interactions
+  document.addEventListener('DOMContentLoaded', () => {
+    const searchInput = document.getElementById('course-search-input');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.course-card');
+
+    let activeFilter = 'all';
+
+    function filterCards() {
+      const query = (searchInput ? searchInput.value : '').toLowerCase().trim();
+
+      cards.forEach(card => {
+        const text = card.textContent.toLowerCase();
+        const cardStatus = card.getAttribute('data-status');
+
+        const matchesQuery = query === '' || text.includes(query);
+        const matchesFilter = activeFilter === 'all' || cardStatus === activeFilter;
+
+        if (matchesQuery && matchesFilter) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener('input', filterCards);
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-semibold');
+          b.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+
+        btn.classList.add('bg-primary-container', 'text-on-primary-container', 'font-semibold');
+        btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+
+        activeFilter = btn.getAttribute('data-filter') || 'all';
+        filterCards();
+      });
+    });
+  });
+</script></main><footer class="w-full bg-surface-container-lowest border-t border-outline-variant/20 py-space-lg"><div class="w-full px-margin-lg flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant"><div class="flex items-center gap-space-sm"><span class="font-label-md text-label-md text-on-surface font-semibold">Cátedra Digital</span><span class="text-xs text-outline">•</span><span class="font-body-sm text-body-sm text-on-surface-variant">Sistema de Gestión Académica y Cierre de Actas</span></div><div class="flex items-center gap-space-lg"><span class="font-label-sm text-label-sm text-on-surface-variant">© 2025 Universidad Nacional. Todos los derechos reservados.</span></div></div></footer>
+
+</body></html>
